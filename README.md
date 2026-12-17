@@ -3,15 +3,15 @@
 ## 🚀 About Me  
 💡 Passionate about Technology, AI, and Data Science  
 🎓 Completed Data Science and Machine Learning
-🔍 Exploring Deep Learning frameworks using TensorFlow 
+🔍 Exploring Deep Learning frameworks
 
 
 ## 🛠️ Skills & Technologies  
-- Programming: Python, Bash  
+- Programming: Python, Bash , SQL
 - Linux Administration: Server Management
-- Data Analysis: Matplotlib, Seaborn 
+- Data Analysis: Matplotlib, Seaborn, Tableau
 - Data Science: Pandas, NumPy 
-- Machine Learning: Scikit-Learn, TensorFlow  
+- Machine Learning: Scikit-Learn
 
 
 ## 🌍 Connect With Me  
